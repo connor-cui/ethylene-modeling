@@ -1,0 +1,20 @@
+[submodule "georgia-tech-original"]
+	path = georgia-tech-original
+	url = https://github.com/connor-cui/Ethylene_Model.git
+	branch = main
+[submodule "hass-avocado"]
+	path = hass-avocado
+	url = https://github.com/connor-cui/hass-avocado-ml-research.git
+	branch = main
+[submodule "tomato-ailsa-craig"]
+	path = tomato-ailsa-craig
+	url = https://github.com/connor-cui/hass-avocado-ml-research.git
+	branch = ailsa-craig-tomato
+[submodule "tomato-momotaro"]
+	path = tomato-momotaro
+	url = https://github.com/connor-cui/hass-avocado-ml-research.git
+	branch = claude/momotaro-054e9b
+[submodule "tomato-micro-tom"]
+	path = tomato-micro-tom
+	url = https://github.com/connor-cui/hass-avocado-ml-research.git
+	branch = claude/micro-tom-f6191f
