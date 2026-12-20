@@ -1,6 +1,6 @@
 # Ethylene modelling: how avocados and tomatoes ripen
 
-Connor Cui, high-school researcher. Started at Georgia Tech in summer 2026; ongoing.
+Connor Cui, high-school researcher in Dr. Tong's computational biology lab at Georgia Tech since 2025. Ongoing.
 
 Fruit like avocados and tomatoes are climacteric: once ripening starts, the fruit makes ethylene, and that
 ethylene speeds up its own production and the softening and colour change that follow. This project takes a published
@@ -29,11 +29,13 @@ holds only a scoping note.
 
 ## How it started: Georgia Tech
 
-In summer 2026 Connor visited Georgia Tech in Atlanta and began the project with Dr. Zhaohui (Julene) Tong and
-Abigael (Abi) Wahlen, a PhD candidate at Georgia Tech. The first version transferred the avocado model to cherry tomato,
-using one published ethylene curve and fruit colour measured from photographs with the image pipeline. In July 2026
-Connor sent them a project report ("Ethylene Paper") and the data spreadsheet ("Ethylene Data"), and invited them to
-the code on GitHub.
+Connor has worked in Dr. Zhaohui (Julene) Tong's computational biology lab at Georgia Tech since 2025, combining
+machine learning with mechanistic ripening models. In 2026 Connor spent a month on site in Atlanta collecting data
+with Abigael (Abi) Wahlen, a PhD candidate, and presented the findings to the lab. The first version transferred the
+avocado model to cherry tomato, using one published ethylene curve and fruit colour measured from photographs with
+the image pipeline. In July 2026 Connor sent the lab a project report ("Ethylene Paper") and the data spreadsheet
+("Ethylene Data"). A $1,200 Bowman-Brockman grant is funding ethylene sensors so the models can be validated on
+first-hand measurements.
 
 Since September 2026 Connor and Abi have met online every few weeks. Abi supplied the papers on data augmentation
 and enzyme kinetics that shaped the synthetic-data work, and suggested 'Ailsa Craig' as the first tomato cultivar
@@ -114,6 +116,4 @@ git clone --recurse-submodules https://github.com/connor-cui/ethylene-modeling.g
 That downloads all five parts, about 2 GB in total. To update every folder to the newest commit of its branch
 later, run `git submodule update --remote` and commit the result.
 
-On Connor's own computer, the working copy of everything is `D:\Connor's_Drive\Codex_Editing`, with each tomato
-cultivar in its own worktree under `.claude\worktrees\`. Copyrighted paper PDFs, downloaded web pages and the
-sealed test data stay on that computer and are never committed.
+Copyrighted paper PDFs, downloaded web pages and the sealed test data are kept off GitHub.
