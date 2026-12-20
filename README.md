@@ -1,17 +1,35 @@
 # Ethylene modelling: how avocados and tomatoes ripen
 
-Connor Cui, high-school researcher in Dr. Tong's computational biology lab at Georgia Tech since 2025. Ongoing.
+By Connor Cui, high-school researcher in Dr. Zhaohui (Julene) Tong's computational biology lab at Georgia Tech since
+2025. Sole author of all four abstracts below.
 
-Fruit like avocados and tomatoes are climacteric: once ripening starts, the fruit makes ethylene, and that
-ethylene speeds up its own production and the softening and colour change that follow. This project takes a published
-mechanistic model of that loop, built for 'Hass' avocado by Gwanpua, Qian and East (2018), and asks three questions:
+## Highlights
+
+- **Two acceptances at an international ISHS symposium.** Model-IT 2027 (Stellenbosch, South Africa) accepted the
+  hybrid neural-network work as an **oral talk** and the tomato threshold work as a **poster**.
+- **A 100,000-fold speed-up.** A neural network built inside a published ripening model estimates a batch of avocados
+  in about 8 milliseconds. Exact Bayesian fitting takes 14 to 17 minutes. On real batches, 27 of its 32 estimates closely
+  matched the slow method.
+- **One model, two species.** The avocado model was carried over to tomato by changing only fruit-specific inputs, then
+  fitted to 13 published ethylene series from 6 laboratories and tested on laboratories it never saw.
+- **A hidden threshold in the biology.** Above an activation energy of about 62 kJ mol⁻¹, tomatoes stored at 15 °C
+  never start ripening, so the classic cold-storage experiment reveals almost nothing. A warmer or riper design cuts
+  the uncertainty by 61%.
+- **Funded and lab-based.** A month of on-site work in Atlanta in 2026, findings presented to the lab, and a $1,200
+  Bowman-Brockman grant for ethylene sensors.
+
+## The question
+
+Avocados and tomatoes are climacteric fruit: once ripening starts, the fruit makes ethylene, and that ethylene speeds
+up its own production and the softening and colour change that follow. This project takes a published mechanistic
+model of that loop, built for 'Hass' avocado by Gwanpua, Qian and East (2018), and asks three questions:
 
 1. Can the model forecast ripening at temperatures and in studies it was never fitted to?
 2. Can machine learning placed inside the model make it fast enough to use batch by batch?
 3. Does the same model transfer to tomato, a different species, by changing only the fruit-specific inputs?
 
-This repository is the home page. Each folder below is a link to the code, data and results for one part of the
-project, pinned to its latest commit. Nothing is copied here.
+This repository is the home page. Each folder below links to the code, data and results for one part of the project,
+pinned to its latest commit.
 
 ## The parts of the project
 
