@@ -1,4 +1,4 @@
-# Ethylene modelling: how avocados and tomatoes ripen
+# Ethylene Modeling
 
 By Connor Cui, high-school researcher in Dr. Zhaohui (Julene) Tong's computational biology lab at Georgia Tech since
 2025. Sole author of all four abstracts below.
