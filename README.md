@@ -96,8 +96,8 @@ Horticultural Supply Chain, Stellenbosch, South Africa, 27 to 30 September 2027.
 
 | # | Title | Part | Status |
 |---|---|---|---|
-| 1 | Discovery of a hidden thermal tipping point in autocatalytic ethylene feedback within a mechanistic avocado ripening model | Hass | Decision pending |
-| 2 | Breaking the species barrier in ethylene modelling through mechanistic transfer learning of autocatalytic ripening dynamics from avocado to tomato | Ailsa Craig | Decision pending |
+| 1 | Discovery of a hidden thermal tipping point in autocatalytic ethylene feedback within a mechanistic avocado ripening model | Hass | In revision (revised abstract due 15 March 2027) |
+| 2 | Breaking the species barrier in ethylene modelling through mechanistic transfer learning of autocatalytic ripening dynamics from avocado to tomato | Ailsa Craig | In revision (revised abstract due 15 March 2027) |
 | 3 | A hidden climacteric threshold governs activation energy identifiability and redefines optimal experimental design in a mechanistic tomato ripening model | Momotaro | **Accepted as a poster** (18 December 2026) |
 | 4 | A novel hybrid neural-mechanistic framework enabling 100,000-fold faster Bayesian inference in avocado ripening models | Hass | **Accepted as an oral talk** (20 December 2026) |
 
